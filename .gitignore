@@ -1,0 +1,15 @@
+# Build
+build/
+cmake-build-*/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+*.save
+
+# Secrets — никогда не коммитить!
+.env
+_env
